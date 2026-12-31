@@ -1,0 +1,10 @@
+{
+  "status": "PROBLEM",
+  "name": "High CPU load on web-02",
+  "host": "web-02",
+  "severity": "High",
+  "time": "2026.03.14 09:26:53",
+  "opdata": "Load: 11.8",
+  "event_id": "88213",
+  "url": "https://zabbix.example.com/tr_events.php?triggerid=17&eventid=88213"
+}
