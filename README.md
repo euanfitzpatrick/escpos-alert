@@ -1,6 +1,6 @@
 <div align="center">
 
-# escpos-alert
+# ESC/POS Alerts
 
 Print alerts, Markdown and webhooks on 58mm ESC/POS thermal printers.
 
