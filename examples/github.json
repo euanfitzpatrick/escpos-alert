@@ -1,0 +1,16 @@
+{
+  "action": "completed",
+  "workflow_run": {
+    "name": "CI",
+    "head_branch": "main",
+    "head_sha": "4f2a9c1d7be03356",
+    "event": "push",
+    "run_number": 218,
+    "conclusion": "failure",
+    "updated_at": "2026-03-14T09:26:53Z",
+    "html_url": "https://github.com/example/shop/actions/runs/900218",
+    "actor": { "login": "octocat" },
+    "head_commit": { "message": "Tighten checkout validation\n\nDetails." }
+  },
+  "repository": { "full_name": "example/shop" }
+}

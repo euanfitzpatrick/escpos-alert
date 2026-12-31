@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "escpos-alert"
+version = "0.1.0"
+description = "Print alerts, Markdown and webhooks on 58mm ESC/POS thermal printers"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "E. Fitzpatrick" }]
+dependencies = []
+
+[project.optional-dependencies]
+png = ["pillow>=10.1", "segno>=1.5"]
+
+[project.scripts]
+escpos-alert = "escpos_alert.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
